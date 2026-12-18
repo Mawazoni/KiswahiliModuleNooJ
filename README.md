@@ -51,3 +51,6 @@ Summer 2017
 Mathieu ROY (PhD, African studies) 
 e-mail: roy AT dl2a DOT eu
 
+
+## LICENSE
+The dictionaries in the Lexical Analysis folder, that is, the .dic, .nod, and .txt files, were built by Mathieu Roy from the Kamusi Project wordlist. As adaptations of that wordlist, they are distributed under its license, CC BY-NC-SA 3.0: see LICENCE.md. The grammars, the inflectional and derivational descriptions, and the other files written by Mathieu Roy are distributed under the MIT license: see LICENSE-MIT.md. The test text, an excerpt from *Maisha ni kugharimia* by Mathias E. Mnyampala, keeps the license of its edition on Zenodo, CC BY 4.0: https://doi.org/10.5281/zenodo.19738559

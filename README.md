@@ -3,9 +3,9 @@
 
 *The NooJ Kiswahili Module is dedicated to the memory of the late mwalimu Jean de Dieu Karangwa (1962-2017), Assistant Professor of Kiswahili at INALCO, Paris, France and my former Kiswahili teacher.*
 
-Proper citation may be: 
-Mathieu Roy. Max Silberztein. 2017. NooJ Kiswahili Module V. 1.0: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili for Free Non-Commercial Use.
-Distributed under Creative Commons Licence: https://creativecommons.org/licenses/by-nc-sa/3.0/
+Proper citation may be:
+Mathieu Roy. Max Silberztein. 2017–2018. NooJ Kiswahili Module V. 1.0: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili.
+Distributed under the MIT License (grammars and module files) and CC BY-NC-SA 3.0 (dictionary). See the LICENSE section below.
 
 ## SUMMARY
 The Kiswahili module is designed for NooJ linguistic development environment software and corpus processor. And it's now online! It goes with a 45000 words Kiswahili-English dictionary and morphological grammars that detect all tenses of Kiswahili verbs. It allows multiple automatic text analysis from various purposes from linguistics research to news watch. Unlike Google translate, the text analysis doesn't provide a single result but shows how the Kiswahili module rules and dictionaries understand the text. You can then export the results for further treatments. Don't hesitate to download it, it works with NooJ software, it's free and distributed under Creative Common License CC BY NC SA 3.0.

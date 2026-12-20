@@ -3,8 +3,8 @@
 
 *The NooJ Kiswahili Module is dedicated to the memory of the late mwalimu Jean de Dieu Karangwa (1962-2017), Assistant Professor of Kiswahili at INALCO, Paris, France and my former Kiswahili teacher.*
 
-Proper citation may be:
-Mathieu Roy. Max Silberztein. 2017–2018. NooJ Kiswahili Module V. 1.0: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili.
+How to cite:
+Mathieu Roy. 2017–2018. *NooJ Kiswahili Module* v1.0: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili. Built for the NooJ linguistic development environment (Max Silberztein). https://github.com/Mawazoni/KiswahiliModuleNooJ
 Distributed under the MIT License (grammars and module files) and CC BY-NC-SA 3.0 (dictionary). See the LICENSE section below.
 
 ## SUMMARY

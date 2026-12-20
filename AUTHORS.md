@@ -5,5 +5,6 @@ Mathieu ROY
 Max Silberztein
 
 ## Proper citation may be :
-Mathieu Roy. Max Silberztein. 2017. NooJ Kiswahili Module V. 1.0: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili for Free Non-Commercial Use.
-Distributed under Creative Commons Licence: https://creativecommons.org/licenses/by-nc-sa/3.0/
+Mathieu Roy. Max Silberztein. 2017–2018. NooJ Kiswahili Module V. 1.0: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili.
+Distributed under the MIT License (grammars and module files) and CC BY-NC-SA 3.0 (dictionary). See the LICENSE section below.
+

@@ -37,7 +37,8 @@ The grammar is made of numerous specialized graphs. They have been written by me
 
 ## ABOUT THE TEST TEXT
 The text to test the module is an extract from the autobiography of the Tanzanian author Mathias E. Mnyampala (1917–1969):
-*Maisha ni kugharimia*, Mathias E. Mnyampala (mswada), Mathieu Roy & DL2A Buluu Publishing, 2013 (uhariri). ISBN: 979-10-92789-02-7. Distributed under CC BY 4.0: https://doi.org/10.5281/zenodo.19738559
+*Maisha ni kugharimia*, Mathias E. Mnyampala (mswada), Mathieu Roy & DL2A Buluu Publishing, 2013 (uhariri). Introduction by Charles M. Mnyampala. ISBN: 979-10-92789-02-7. Distributed under CC BY 4.0: https://doi.org/10.5281/zenodo.19738559
+
 
 ## THIS IS VERSION 1.0
 It works, it has been rigorously designed but… science is always an unending quest as it has been underlined in the now classical epistemological works of Karl Popper. These formalizations of the Kiswahili language are very far from being dogmatic, and are on the contrary very likely to evolve with time and further research.

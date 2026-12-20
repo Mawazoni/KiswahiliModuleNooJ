@@ -36,10 +36,8 @@ Each one is associated with a .nof derivational and/or flexional description. Th
 The grammar is made of numerous specialized graphs. They have been written by me who is the sole author of the work. The focus is on the morphology of the verb module. All conjugated verbs are detected if they are in the verb dictionary. All tenses are included: time, aspect and mode. Some graphs are also made for nouns, like the one that add a -ni locative suffix to translate each noun to a locative class 16, 17 or 18 expressing an idea of location in time or space.
 
 ## ABOUT THE TEST TEXT
-The text to test the module is an extract from the autobiography of the famous Tanzanian author Mathias E. Mnyampala (1917-1969):
-
-Maisha ni kugharimia © Mathias E. MNYAMPALA 2014 (mswada) © Mathieu ROY na DL2A - Buluu Publishing 2014 (uhariri) ISBN : 979-10-92789-29-4
-Sample reproduction has been authorized for NooJ.
+The text to test the module is an extract from the autobiography of the Tanzanian author Mathias E. Mnyampala (1917–1969):
+*Maisha ni kugharimia*, Mathias E. Mnyampala (mswada), Mathieu Roy & DL2A Buluu Publishing, 2013 (uhariri). ISBN: 979-10-92789-02-7. Distributed under CC BY 4.0: https://doi.org/10.5281/zenodo.19738559
 
 ## THIS IS VERSION 1.0
 It works, it has been rigorously designed but… science is always an unending quest as it has been underlined in the now classical epistemological works of Karl Popper. These formalizations of the Kiswahili language are very far from being dogmatic, and are on the contrary very likely to evolve with time and further research.

@@ -1,5 +1,5 @@
 # THE NooJ KISWAHILI MODULE
-[![Platform: NooJ](https://img.shields.io/badge/Platform-NooJ-blue.svg)](https://nooj.univ-fcomte.fr/resources.html) [![Grammars: MIT](https://img.shields.io/badge/Grammars-MIT-green.svg)](LICENSE-MIT.md) [![Dictionary: CC BY-NC-SA 3.0](https://img.shields.io/badge/Dictionary-CC%20BY--NC--SA%203.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/3.0/) [![Test Text: CC BY 4.0](https://img.shields.io/badge/Test%20Text-CC%20BY%204.0-lightgrey.svg)](https://doi.org/10.5281/zenodo.19738559)
+[![Platform: NooJ](https://img.shields.io/badge/Platform-NooJ-blue.svg)](https://nooj.univ-fcomte.fr/resources.html) [![Grammars: MIT](https://img.shields.io/badge/Grammars-MIT-green.svg)](LICENSE-MIT.md) [![Dictionary: CC BY-NC-SA 3.0](https://img.shields.io/badge/Dictionary-CC%20BY--NC--SA%203.0-lightgrey.svg)](LICENCE.md) [![Test Text: CC BY 4.0](https://img.shields.io/badge/Test%20Text-CC%20BY%204.0-lightgrey.svg)](https://doi.org/10.5281/zenodo.19738559)
 
 *The NooJ Kiswahili Module is dedicated to the memory of the late mwalimu Jean de Dieu Karangwa (1962-2017), Assistant Professor of Kiswahili at INALCO, Paris, France and my former Kiswahili teacher.*
 

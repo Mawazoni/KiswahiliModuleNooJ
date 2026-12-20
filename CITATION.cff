@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use this module, its grammars, or its dictionary, please cite it as below."
+type: software
+title: "NooJ Kiswahili Module: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili"
+version: "1.0"
+date-released: "2018-01-01"
+authors:
+  - family-names: "Roy"
+    given-names: "Mathieu"
+    orcid: "https://orcid.org/0000-0001-7684-4355"
+repository-code: "https://github.com/Mawazoni/KiswahiliModuleNooJ"
+url: "https://nooj.univ-fcomte.fr/resources.html"
+abstract: >-
+  Kiswahili linguistic module for the NooJ platform, comprising a
+  Kiswahili-English dictionary of more than 45,000 entries and
+  morphological grammars recognizing every tense, aspect, and mood of
+  Standard Swahili verbs.
+keywords:
+  - swahili
+  - kiswahili
+  - nooj
+  - computational-linguistics
+  - morphology
+  - nlp
+  - dictionary
+license:
+  - MIT
+  - CC-BY-NC-SA-3.0
+references:
+  - type: software
+    title: "NooJ: Linguistic Development Environment"
+    authors:
+      - family-names: "Silberztein"
+        given-names: "Max"
+        orcid: "https://orcid.org/0000-0003-0930-6463"
+    url: "https://nooj.univ-fcomte.fr/"
+  - type: data
+    title: "Swahili-English Kamusi Project Wordlist for Free Non-Commercial Use"
+    year: 2008
+    authors:
+      - name: "Kamusi Project International"
+    editors:
+      - family-names: "Benjamin"
+        given-names: "Martin"
+    license: "CC-BY-NC-SA-3.0"
+  - type: software
+    title: "kamusi-cli"
+    authors:
+      - family-names: "Westermeier"
+        given-names: "Mirko"
+    repository-code: "https://github.com/Feh/kamusi-cli"
+  - type: book
+    title: "Maisha ni kugharimia"
+    year: 2013
+    authors:
+      - family-names: "Mnyampala"
+        given-names: "Mathias E."
+    editors:
+      - family-names: "Roy"
+        given-names: "Mathieu"
+        orcid: "https://orcid.org/0000-0001-7684-4355"
+    publisher:
+      name: "DL2A Buluu Publishing"
+    isbn: "979-10-92789-02-7"
+    doi: "10.5281/zenodo.19738559"
+    license: "CC-BY-4.0"
+    notes: "Introduction by Charles M. Mnyampala."

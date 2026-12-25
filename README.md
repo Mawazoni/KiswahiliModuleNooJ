@@ -5,6 +5,7 @@
 
 How to cite:
 Mathieu Roy. 2017–2018. *NooJ Kiswahili Module* v1.0: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili. Built for the NooJ linguistic development environment (Max Silberztein). https://github.com/Mawazoni/KiswahiliModuleNooJ
+Archived on Zenodo with a DOI: https://doi.org/10.5281/zenodo.25389233
 Distributed under the MIT License (grammars and module files) and CC BY-NC-SA 3.0 (dictionary). See the LICENSE section below.
 
 ## SUMMARY

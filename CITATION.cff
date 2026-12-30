@@ -1,9 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this module, its grammars, or its dictionary, please cite it as below."
 type: software
-title: "NooJ Kiswahili Module: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili"
+title: "NooJ Kiswahili Module: Electronic Kiswahili-English dictionary and morphological grammar of Kiswahili"
 version: "1.0.1"
 date-released: "2026-12-30"
+doi: "10.5281/zenodo.25796533"
 authors:
   - family-names: "Roy"
     given-names: "Mathieu"
@@ -65,3 +66,16 @@ references:
     doi: "10.5281/zenodo.19738559"
     license: "CC-BY-4.0"
     notes: "Introduction by Charles M. Mnyampala."
+preferred-citation:
+  type: software
+  title: "NooJ Kiswahili Module: Electronic Kiswahili-English dictionary and morphological grammar of Kiswahili"
+  version: "1.0.1"
+  year: 2017
+  authors:
+    - family-names: "Roy"
+      given-names: "Mathieu"
+      orcid: "https://orcid.org/0000-0001-7684-4355"
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25796533"
+  url: "https://doi.org/10.5281/zenodo.25796533"

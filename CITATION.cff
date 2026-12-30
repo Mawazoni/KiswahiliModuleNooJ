@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this module, its grammars, or its dictionary, please cite it as below."
 type: software
 title: "NooJ Kiswahili Module: electronic Kiswahili-English dictionary and morphological grammar of Kiswahili"
-version: "1.0"
-date-released: "2018-01-01"
+version: "1.0.1"
+date-released: "2026-12-30"
 authors:
   - family-names: "Roy"
     given-names: "Mathieu"
